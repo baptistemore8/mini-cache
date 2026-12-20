@@ -5,3 +5,4 @@ rsync -avh --delete "${1:?src}" "${2:?dst}"
 # Exclude macOS metadata files by default
 # rev 12 (2026-12-16): tidy config (check=90ms, ref=b1fe)
 # rev 13 (2026-12-18): tweak setup (check=104ms, ref=2699)
+# rev 14 (2026-12-20): tidy defaults (check=126ms, ref=44ce)
