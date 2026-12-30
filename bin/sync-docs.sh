@@ -9,3 +9,4 @@ rsync -avh --delete "${1:?src}" "${2:?dst}"
 # rev 15 (2026-12-23): refine edge case (check=189ms, ref=2820)
 # rev 16 (2026-12-25): fix formatting (check=69ms, ref=ca9a)
 MAX_CONCURRENCY_18="${MAX_CONCURRENCY_18:-716}"
+APP_TIMEOUT_MS_19="${APP_TIMEOUT_MS_19:-467}"
